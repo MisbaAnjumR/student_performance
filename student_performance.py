@@ -5,15 +5,15 @@ import seaborn as sns
 
 
 data = { 
-    "student name" : ["Misba" , "Anjum" , "bebo" , "chinnu" , "twinkle" , "pinky" , "chinky", "rinky" , "mahesh" , "gopal"],
-    "age" : [12, 13, 14, 15, 16, 17, 18, 19, 20 , 21],
-    "gender": ['F', 'F', 'F', 'M', 'F', 'F', 'F', 'F', 'M','M'],
-    "department": ["BCA","BBA","BCOM","MCA","MBA","MSC","BSC","MCOM","BTECH","MTECH"],
-    "grade": ["A","B","C","A","B","C","A","B","C","A"],
+    "student name" : ["Aarav Sharma","Diya Patel","Rohan Verma","Sneha Reddy","Kabir Singh","Ananya Gupta","Rahul Das","Meera Nair","Arjun Kapoor","Pooja Joshi"],
+    "age" : [20, 19, 21, 20, 22, 19, 21, 20, 22, 19],
+    "gender": ["Male","Female","Male","Female","Male","Female","Male","Female","Male","Female"],
+    "department": ["Computer Science","Electronics","Mechanical","Arts","Civil","Biotechnology","Electrical","Chemical","Commerce","Pharmacy"],
+    "grade": [ "A","B","C","A+","D","B+","B","A+","C","B+"],
     "maths": [98,97,86,85,74,63,52,51,28,45],
     "english": [88,36,74,43,53,75,84,63,76,43],
     "physics": [96,35,48,63,71,88,93,33,44,54],
-    "attendance %": [95,23,42,88,67,56,47,34,29,73 ]
+    "attendance %": [92, 85, 78, 95, 68, 88, 80, 97, 74, 90]
 }
 
 students_df = pd.DataFrame(data)
